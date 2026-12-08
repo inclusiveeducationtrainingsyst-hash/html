@@ -46,7 +46,7 @@ function resolveResourceUrl(url) {
       videoFolder = 'video/';
     }
   }
-  return SUPABASE_URL + '/storage/v1/object/public/' + bucket + '/' + videoFolder + path;
+  return SUPABASE_URL + '/storage/v1/object/public/' + bucket + '/' + videoFolder + encodeURI(path);
 }
 
 /* ============ Video retry state tracker (Teacher page) ============ */
